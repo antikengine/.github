@@ -31,7 +31,7 @@ protobuf definitions, and practical examples.
 
 ## Demo
 
-<!-- Replace this comment with the GitHub user-attachment URL for antik cli browser check.mp4, on its own line. -->
+https://github.com/user-attachments/assets/2f23cc39-0fb2-487b-998c-7b73305e0e14
 
 ## Screenshots
 
